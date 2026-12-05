@@ -1,15 +1,10 @@
 {
-  "experimental": {
-    "extensionReloading": true,
-    "modelSteering": true,
-    "autoMemory": true,
-    "topicUpdateNarration": true,
-    "voiceMode": true,
-    "adk": {
-      "agentSessionNoninteractiveEnabled": true
-    }
-  },
-  "general": {
-    "devtools": true
-  }
+	"mcpServers":
+	{
+		"inzoi-modkit":
+		{
+			"type": "http",
+			"url": "http://127.0.0.1:11213/mcp"
+		}
+	}
 }
